@@ -16,7 +16,7 @@ US06 - As a student, I want to approve student participation so that events are 
 US07 - As a faculty coordinator, I want to view participation reports so that I can track student involvement.
 
 
-#Acceptance Criteria
+# Acceptance Criteria
 
 US-1: Student Registration
 - Given the student is on the registration page
