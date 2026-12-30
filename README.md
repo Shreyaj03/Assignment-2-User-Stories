@@ -38,3 +38,12 @@ US-4: Event Registration
 - When the student clicks on register for an event
 - Then the participation should be confirmed
 
+US-5: Add Event
+- Given the admin is logged in
+- When event details are submitted
+- Then the event should be added to the system
+
+US-6: Approve Participation
+- Given a student has registered for an event
+- When the admin approves the request
+- Then the student status should change to approved
