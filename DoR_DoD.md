@@ -1,7 +1,7 @@
 # DoR
 
--Story is clear
--Acceptance criteria defined
+_Story is clear
+_Acceptance criteria defined
 -Stakeholder identified
 
 # DoD
