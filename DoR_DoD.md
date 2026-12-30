@@ -6,8 +6,10 @@
 
 -Stakeholder identified
 
-# DoD
+## DoD
 
 -Story implemented
+
 -Tested
+
 -Documented
